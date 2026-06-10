@@ -44,4 +44,4 @@ python -m uvicorn src.api:app --reload
 
 ## Author
 
-Iron Aman
+Aman Verma
